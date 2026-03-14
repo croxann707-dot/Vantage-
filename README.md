@@ -1,1 +1,1 @@
-# Vantage-
+https://g.co/gemini/share/bf24afa32a9a# Vantage-
